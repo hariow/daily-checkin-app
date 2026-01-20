@@ -1,0 +1,5 @@
+Mood: happy, Sleep: yes, Exercise: no
+Mood: happy, Sleep: no, Exercise: no
+2026-01-20 | Mood: sad, Sleep: yes, Exercise: yes
+2026-01-20 | Mood: ok, Sleep: yes, Exercise: yes
+2026-01-20 | Mood: happy, Sleep: yes, Exercise: yes
